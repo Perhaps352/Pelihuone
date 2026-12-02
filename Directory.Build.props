@@ -1,0 +1,14 @@
+<Project>
+  <!-- Yhteiset asetukset kaikille projekteille (docs/arkkitehtuuri.md, Teknologiat). -->
+  <PropertyGroup>
+    <LangVersion>14</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <!-- Puuttuva XML-kommentti (CS1591) on varoitus ja siten virhe. -->
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <!-- .editorconfigin säännöt (ei var, aaltosulkeet, nimeäminen) tarkistetaan dotnet buildissa. -->
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+    <AnalysisLevel>latest</AnalysisLevel>
+  </PropertyGroup>
+</Project>
